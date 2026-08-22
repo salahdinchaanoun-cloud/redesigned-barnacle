@@ -12,7 +12,7 @@ global.botNumber = ""
 global.botNumberCode = ""  // حط رقم البوت هنا عشان يوصلك الكود
 
 
-global.owner = [""] // هنا رقم المطور
+global.owner = ["212646591424"] // هنا رقم المطور
 
 global.suittag = [""] 
 
@@ -29,7 +29,7 @@ global.botsofon = true
 
 
 global.botname = "𝐁𝐎𝐓 𝟏𝟗𝟖𝟓"
-global.dev = "𝐋𝐎𝐘𝐃"
+global.dev = "SALAH DIN TECH"
 global.packname = '𝐋𝐎𝐘𝐃'
 global.author = '...'
 global.geld = "Euro"
@@ -44,7 +44,7 @@ global.ch = {
 
 global.yt = 'https://youtube.com/@anrod_edit?si=usQAE3GtH6TJqkst'
 global.tk = 'https://www.tiktok.com/@mohammad_bln_1985?_r=1&_t=ZS-983g2mOq6u0'
-global.sp = 'https://chat.whatsapp.com/KJIgAhbqtj2KSXOKR4NKPM?s=cl&p=a&ilr=1&amv=2'
+global.sp = 'https://chat.whatsapp.com/Hno94ecqtzT2WdpFVYokM7?s=cl&p=a&mlu=4'
 
 
 let file = fileURLToPath(import.meta.url)
